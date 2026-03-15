@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Cardiologist</title>
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background:white;
+color:#222;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#430518;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav ul li{
+cursor:pointer;
+font-weight:500;
+}
+
+.btn{
+background:#430518;
+color:white;
+padding:10px 22px;
+border-radius:30px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#D4AF37;
+}
+
+/* HERO */
+
+.hero{
+padding:120px 8%;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.hero h1{
+font-size:48px;
+color:#430518;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+line-height:1.7;
+margin-bottom:30px;
+}
+
+.hero-icons{
+display:flex;
+gap:25px;
+margin-top:20px;
+}
+
+.hero-icons i{
+font-size:28px;
+color:#D4AF37;
+}
+
+/* FEATURES */
+
+.features{
+padding:100px 8%;
+background:#fafafa;
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+color:#430518;
+margin-bottom:70px;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:40px;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+text-align:center;
+transition:0.4s;
+border:1px solid #eee;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+
+.card i{
+font-size:40px;
+color:#430518;
+margin-bottom:20px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+/* SERVICES */
+
+.services{
+padding:100px 8%;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:40px;
+}
+
+.service{
+background:#430518;
+color:white;
+padding:40px;
+border-radius:20px;
+transition:0.4s;
+}
+
+.service:hover{
+background:#D4AF37;
+}
+
+.service i{
+font-size:35px;
+margin-bottom:20px;
+}
+
+/* CTA */
+
+.cta{
+padding:100px 8%;
+text-align:center;
+background:#430518;
+color:white;
+}
+
+.cta h2{
+font-size:38px;
+margin-bottom:20px;
+}
+
+.cta a{
+background:#D4AF37;
+color:#222;
+padding:14px 30px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+padding:40px 8%;
+background:#111;
+color:#aaa;
+text-align:center;
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<div class="logo">CardioCare</div>
+
+<ul>
+<li>Home</li>
+<li>Services</li>
+<li>About</li>
+<li>Contact</li>
+</ul>
+
+<a href="#" class="btn">Book Appointment</a>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<h1>Advanced Heart Care You Can Trust</h1>
+
+<p>
+Providing world-class cardiology care with advanced diagnostics, prevention,
+and personalized treatment for a healthier heart.
+</p>
+
+<a href="#" class="btn">Schedule Visit</a>
+
+<div class="hero-icons">
+<i class="fa-solid fa-heart-pulse"></i>
+<i class="fa-solid fa-stethoscope"></i>
+<i class="fa-solid fa-heart-circle-check"></i>
+<i class="fa-solid fa-user-doctor"></i>
+</div>
+
+</div>
+
+<div style="font-size:160px; color:#430518; text-align:center;">
+<i class="fa-solid fa-heart-pulse"></i>
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="features">
+
+<h2 class="section-title">Why Choose Our Clinic</h2>
+
+<div class="feature-grid">
+
+<div class="card">
+<i class="fa-solid fa-heart"></i>
+<h3>Expert Cardiologist</h3>
+<p>Highly experienced heart specialist delivering advanced treatments.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-microscope"></i>
+<h3>Advanced Diagnostics</h3>
+<p>Modern technology for accurate heart health evaluation.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-clock"></i>
+<h3>Quick Appointments</h3>
+<p>Fast scheduling with minimal waiting time.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-shield-heart"></i>
+<h3>Preventive Care</h3>
+<p>Comprehensive heart disease prevention programs.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="service-grid">
+
+<div class="service">
+<i class="fa-solid fa-heart-pulse"></i>
+<h3>Heart Checkup</h3>
+<p>Comprehensive heart screening and diagnosis.</p>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-wave-square"></i>
+<h3>ECG Testing</h3>
+<p>Advanced ECG monitoring for heart rhythm analysis.</p>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-heart-circle-bolt"></i>
+<h3>Cardiac Treatment</h3>
+<p>Personalized treatment plans for heart conditions.</p>
+</div>
+
+<div class="service">
+<i class="fa-solid fa-hand-holding-heart"></i>
+<h3>Preventive Programs</h3>
+<p>Programs designed to maintain long-term heart health.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+<h2>Your Heart Deserves the Best Care</h2>
+
+<p>Book an appointment today with our cardiology specialist.</p>
+
+<br>
+
+<a href="#">Book Appointment</a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 CardioCare Clinic • Premium Heart Care</p>
+
+</footer>
+
+</body>
+</html>
